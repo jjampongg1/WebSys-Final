@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alphabet Lesson</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/alphabet.css">
+</head>
+<body>
+
+  <div class="lesson-container">
+
+    <!-- CLOSE BUTTON -->
+    <button class="close-btn" onclick="window.location.href='dashboard.html'">✕</button>
+
+    <!-- LESSON CARD -->
+    <div class="lesson-card">
+
+      <!-- LETTER -->
+      <div class="letter-section">
+        <h1 id="letterDisplay">Aa</h1>
+      </div>
+
+      <!-- IMAGE -->
+      <div class="image-section">
+        <div class="image-placeholder">
+          Image
+        </div>
+      </div>
+
+      <!-- AUDIO BUTTON -->
+      <button class="audio-btn">
+        🔊
+      </button>
+
+      <!-- NAV BUTTONS -->
+      <div class="nav-buttons">
+
+        <!-- BACK BUTTON -->
+        <button class="back-btn" onclick="previousLetter()">
+          ‹
+        </button>
+
+        <!-- NEXT BUTTON -->
+        <button class="next-btn" onclick="nextLetter()">
+          ›
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    // LETTER DATA
+    const alphabetData = [
+      {
+        letter: "Aa"
+      },
+      {
+        letter: "Bb"
+      },
+      {
+        letter: "Cc"
+      }
+    ];
+
+    let currentIndex = 0;
+
+    const letterDisplay =
+      document.getElementById("letterDisplay");
+
+    const backBtn =
+      document.querySelector(".back-btn");
+
+    // UPDATE DISPLAY
+    function updateLesson(){
+
+      // CHANGE LETTER
+      letterDisplay.textContent =
+        alphabetData[currentIndex].letter;
+
+      // SHOW BACK BUTTON ONLY FROM Bb ONWARDS
+      if(currentIndex > 0){
+        backBtn.style.display = "flex";
+      }
+      else{
+        backBtn.style.display = "none";
+      }
+    }
+
+    // NEXT LETTER
+    function nextLetter(){
+
+      if(currentIndex < alphabetData.length - 1){
+        currentIndex++;
+      }
+
+      updateLesson();
+    }
+
+    // PREVIOUS LETTER
+    function previousLetter(){
+
+      if(currentIndex > 0){
+        currentIndex--;
+      }
+
+      updateLesson();
+    }
+
+    // INITIAL LOAD
+    updateLesson();
+
+  </script>
+
+</body>
+</html>

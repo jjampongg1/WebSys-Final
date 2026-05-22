@@ -1,0 +1,113 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Baloo 2', cursive;
+}
+
+body{
+  width:100%;
+  height:100vh;
+  background:#efefef;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* MODAL */
+.lesson-modal{
+  width:1080px;
+  height:670px;
+  background:#9fd7f7;
+  border-radius:42px;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:40px;
+}
+
+/* CLOSE BUTTON */
+.close-btn{
+  position:absolute;
+  top:35px;
+  left:50px;
+  width:78px;
+  height:78px;
+  border:none;
+  border-radius:50%;
+  background:#9f9f9f;
+  color:white;
+  font-size:52px;
+  font-weight:700;
+  cursor:pointer;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  line-height:1;
+}
+
+/* TITLE */
+.lesson-title{
+  text-align:center;
+  font-size:86px;
+  font-weight:800;
+  color:black;
+  line-height:1.15;
+  margin-bottom:90px;
+}
+
+/* CONTINUE BUTTON */
+.continue-btn{
+  width:380px;
+  height:130px;
+  border:none;
+  border-radius:34px;
+  background:#2da3ef;
+  color:black;
+  font-size:54px;
+  font-weight:700;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.continue-btn:hover{
+  transform:scale(1.03);
+}
+
+/* RESPONSIVE */
+@media(max-width:1200px){
+
+  .lesson-modal{
+    width:90%;
+    height:auto;
+    padding:100px 40px;
+  }
+
+  .lesson-title{
+    font-size:64px;
+  }
+}
+
+@media(max-width:768px){
+
+  .lesson-title{
+    font-size:42px;
+    margin-bottom:50px;
+  }
+
+  .continue-btn{
+    width:260px;
+    height:90px;
+    font-size:38px;
+  }
+
+  .close-btn{
+    width:60px;
+    height:60px;
+    font-size:38px;
+    top:20px;
+    left:20px;
+  }
+}

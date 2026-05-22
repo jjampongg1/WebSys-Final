@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FunMinds - Progress</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/progress.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <h1>FunMinds</h1>
+
+    <div class="profile-icon"></div>
+  </header>
+
+  <!-- CLOSE BUTTON -->
+  <div class="close-btn" title="Back to dashboard"></div>
+
+  <!-- PAGE TITLE -->
+  <h2 class="page-title">My Progress</h2>
+
+  <!-- USER CARD -->
+  <section class="user-card">
+
+    <div class="user-left">
+
+      <div class="user-image"></div>
+
+      <!-- USERNAME FROM ACCOUNT -->
+      <h1 id="username">Username</h1>
+
+    </div>
+
+    <div class="overall-status">
+
+      <div class="status-text">
+        Overall<br> Status
+      </div>
+
+      <!-- DEFAULT 0% -->
+      <div class="progress-circle" style="--progress: 0;">
+        <span>0%</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PROGRESS LIST -->
+  <section class="progress-container">
+
+    <!-- CARD -->
+    <div class="progress-card">
+
+      <div class="progress-circle large" style="--progress: 0;">
+        <span>0%</span>
+      </div>
+
+      <div class="lesson-info">
+        <h3>Alphabet</h3>
+        <p>Lesson 1: Letter Recognition Part 1</p>
+      </div>
+
+    </div>
+
+    <!-- CARD -->
+    <div class="progress-card">
+
+      <div class="progress-circle large" style="--progress: 0;">
+        <span>0%</span>
+      </div>
+
+      <div class="lesson-info">
+        <h3>Phonetics</h3>
+        <p>Lesson 1: Phonetics</p>
+      </div>
+
+    </div>
+
+    <!-- CARD -->
+    <div class="progress-card">
+
+      <div class="progress-circle large" style="--progress: 0;">
+        <span>0%</span>
+      </div>
+
+      <div class="lesson-info">
+        <h3>Reading</h3>
+        <p>Lesson 1: Basic Reading</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <script>
+    document.querySelector('.close-btn').addEventListener('click', () => {
+      window.location.href = 'dashboard.html';
+    });
+  </script>
+</body>
+</html>

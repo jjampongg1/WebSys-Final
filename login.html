@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FunMinds Login</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <section class="login-page">
+
+   
+        <div class="login-left">
+
+    
+            <div class="logo-section">
+
+                <div class="logo-wireframe">
+                    <img src="images/logo-placeholder.png" alt="Logo">
+                </div>
+
+                <h1>FunMinds</h1>
+
+            </div>
+
+
+            <div class="login-text">
+
+                <p>
+                    Start your reading journey with our interactive platform
+                    simple, engaging activities that build reading and
+                    comprehension skills.
+                </p>
+
+            </div>
+
+  
+            <div class="kids-wireframe">
+                <img src="images/kids-placeholder.png" alt="Kids Illustration">
+            </div>
+
+        </div>
+
+        <div class="login-right">
+
+            <p class="techkeep">TechKeep</p>
+
+   
+            <div class="profile-wireframe">
+                <img src="images/hero-placeholder.png" alt="Profile Placeholder">
+            </div>
+
+
+            <div class="form-toggle">
+                <button type="button" id="loginToggle" class="active">Login</button>
+                <button type="button" id="signupToggle">Sign Up</button>
+            </div>
+
+            <form id="authForm" class="login-form">
+                <input id="usernameInput" name="username" type="text" placeholder="Username" autocomplete="username" required>
+                <input id="passwordInput" name="password" type="password" placeholder="Password" autocomplete="current-password" required>
+                <div class="password-toggle">
+                    <input type="checkbox" id="showPasswordCheckbox">
+                    <label for="showPasswordCheckbox">Show password</label>
+                </div>
+                <input id="confirmPasswordInput" name="confirmPassword" type="password" placeholder="Confirm Password" class="hidden" autocomplete="new-password">
+                <button type="submit" id="submitButton">Login</button>
+            </form>
+
+            <div id="message" class="form-message" aria-live="polite"></div>
+            <div id="switchText" class="form-switch-text"></div>
+
+        </div>
+
+    </section>
+
+    <script src="js/login.js"></script>
+</body>
+</html>

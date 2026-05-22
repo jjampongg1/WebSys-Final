@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Colors Lesson</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/colors.css">
+</head>
+<body>
+
+  <div class="lesson-container">
+
+    <!-- CLOSE BUTTON -->
+    <button class="close-btn" onclick="window.location.href='dashboard.html'">✕</button>
+
+    <!-- CARD -->
+    <div class="lesson-card">
+
+      <!-- COLOR NAME -->
+      <div class="color-section">
+        <h1 id="colorName">Red</h1>
+      </div>
+
+      <!-- COLOR DISPLAY -->
+      <div class="color-display">
+
+        <div class="color-circle" id="colorCircle"></div>
+
+      </div>
+
+      <!-- AUDIO BUTTON -->
+      <button class="audio-btn">
+        🔊
+      </button>
+
+      <!-- NAVIGATION -->
+      <div class="nav-buttons">
+
+        <!-- BACK -->
+        <button class="back-btn" onclick="previousColor()">
+          ‹
+        </button>
+
+        <!-- NEXT -->
+        <button class="next-btn" onclick="nextColor()">
+          ›
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script>
+
+    // COLORS DATA
+    const colorsData = [
+      {
+        name: "Red",
+        color: "#e0001a"
+      },
+      {
+        name: "Blue",
+        color: "#267dff"
+      },
+      {
+        name: "Green",
+        color: "#39b54a"
+      },
+      {
+        name: "Yellow",
+        color: "#ffd633"
+      }
+    ];
+
+    let currentIndex = 0;
+
+    const colorName =
+      document.getElementById("colorName");
+
+    const colorCircle =
+      document.getElementById("colorCircle");
+
+    const backBtn =
+      document.querySelector(".back-btn");
+
+    // UPDATE DISPLAY
+    function updateColor(){
+
+      colorName.textContent =
+        colorsData[currentIndex].name;
+
+      colorCircle.style.background =
+        colorsData[currentIndex].color;
+
+      // SHOW BACK BUTTON AFTER RED
+      if(currentIndex > 0){
+        backBtn.style.display = "flex";
+      }
+      else{
+        backBtn.style.display = "none";
+      }
+
+    }
+
+    // NEXT COLOR
+    function nextColor(){
+
+      if(currentIndex < colorsData.length - 1){
+        currentIndex++;
+      }
+
+      updateColor();
+    }
+
+    // PREVIOUS COLOR
+    function previousColor(){
+
+      if(currentIndex > 0){
+        currentIndex--;
+      }
+
+      updateColor();
+    }
+
+    // INITIAL LOAD
+    updateColor();
+
+  </script>
+
+</body>
+</html>
